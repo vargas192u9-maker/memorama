@@ -35,7 +35,7 @@ function header() {
 }
 
 function homeView() {
-  root.innerHTML = `${header()}<section class="home-layout"><div class="home-copy"><p class="eyebrow">Aprender jugando</p><h1>Memorama ético</h1><p class="intro">Encuentra conceptos y definiciones sobre decisiones éticas. Dos jugadores compiten; una persona guía y observa.</p><div class="button-row"><button class="button" data-action="create">Crear partida</button><button class="button secondary" data-action="join-form">Unirse a partida</button></div><p class="form-note">La persona que crea la partida será espectadora.</p></div><div class="home-art" aria-hidden="true"><div class="sample-stack"><div class="sample-card one">Confianza</div><div class="sample-card two">Consecuencias</div><div class="sample-card three">¿Qué decisiones nos acercan a una sociedad más justa?</div></div></div></section>`;
+  root.innerHTML = `${header()}<section class="home-layout"><div class="home-copy"><p class="eyebrow">Aprender jugando</p><h1>Toma de decisiones éticas</h1><p class="intro">Explora cómo identificar un problema, analizar opciones, evaluar qué es justo y decidir con responsabilidad en instituciones y organizaciones.</p><div class="button-row"><button class="button" data-action="create">Crear partida</button><button class="button secondary" data-action="join-form">Unirse a partida</button></div><p class="form-note">La persona que crea la partida será espectadora.</p></div><div class="home-art" aria-hidden="true"><div class="sample-stack"><div class="sample-card one">Identificar</div><div class="sample-card two">Analizar</div><div class="sample-card three">Elegir con justicia y responsabilidad</div></div></div></section>`;
 }
 
 function joinFormView(code = "") {
