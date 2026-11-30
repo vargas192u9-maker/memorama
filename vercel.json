@@ -1,0 +1,6 @@
+{
+  "outputDirectory": "dist",
+  "buildCommand": "npm run build",
+  "cleanUrls": true
+}
+
