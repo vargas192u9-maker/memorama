@@ -67,14 +67,14 @@ set search_path = ''
 as $$
   with pairs(pair_id, term, definition) as (
     values
-      ('1', '¿Qué son las decisiones éticas?', 'Proceso de elegir cómo actuar ante diferentes situaciones, distinguiendo entre lo correcto y lo incorrecto.'),
-      ('2', 'Decisiones éticas', 'Consideran las consecuencias de nuestras acciones y cómo afectan a los demás.'),
-      ('3', 'Responsabilidad social', 'Considerar el impacto de las acciones de una organización sobre los demás y la sociedad.'),
-      ('4', 'Confianza', 'Una organización puede generar confianza cuando actúa de manera ética.'),
-      ('5', 'Sostenibilidad', 'Uno de los beneficios de aplicar decisiones éticas de manera responsable.'),
-      ('6', 'Caso Volkswagen — 2015', 'Se descubrió software que detectaba las pruebas de emisiones contaminantes y permitía mostrar resultados que cumplían las normas.'),
-      ('7', 'Consecuencias de malas decisiones éticas', 'Sanciones, baja reputación y pérdida de confianza.'),
-      ('8', 'Consecuencias a largo plazo', 'Una organización puede llegar a sufrir graves repercusiones e incluso un cierre.')
+      ('1', '¿Qué son las decisiones éticas?', 'Proceso de elegir cómo actuar, distinguir entre lo correcto y lo incorrecto y considerar cómo afectan nuestras acciones a los demás.'),
+      ('2', 'Identificar', 'Reconocer la situación o el problema que requiere una decisión.'),
+      ('3', 'Analizar', 'Considerar las opciones disponibles y las posibles consecuencias de cada una.'),
+      ('4', 'Evaluar', 'Valorar cuál alternativa es la más justa y responsable.'),
+      ('5', 'Decidir', 'Elegir la mejor opción y asumir sus consecuencias.'),
+      ('6', 'Factores que influyen', 'Valores personales, normas y políticas de la organización, leyes y reglamentos.'),
+      ('7', 'Importancia y beneficios', 'Fortalece la responsabilidad social, genera confianza y favorece la sostenibilidad. También ayuda a proteger a las personas y cuidar la imagen y el crecimiento de la organización.'),
+      ('8', 'Caso Volkswagen (2015)', 'Se descubrió software en ciertos vehículos diésel que reconocía las pruebas de emisiones. En las pruebas mostraba resultados dentro de las normas, pero en el uso normal podía emitir muchos más contaminantes. Decisiones así pueden causar pérdida de confianza, sanciones legales y pérdidas económicas.')
   ),
   expanded as (
     select p.pair_id, val as text, kind
